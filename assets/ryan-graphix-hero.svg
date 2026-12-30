@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ryan Graphix — creative developer and designer</title>
+  <desc id="hero-desc">A premium dark hero with a floating three-dimensional cube, orbital lines, and soft violet and cyan light.</desc>
+  <defs>
+    <linearGradient id="background" x1="80" y1="20" x2="1120" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="0.52" stop-color="#11162A"/>
+      <stop offset="1" stop-color="#090C16"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 292) rotate(90) scale(230)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="0.48" stop-color="#4F46E5" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyan-halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 120) rotate(90) scale(150)">
+      <stop stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="68" y1="280" x2="480" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="cube-top" x1="812" y1="174" x2="1000" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="cube-left" x1="770" y1="240" x2="900" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D5CE7"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="cube-right" x1="910" y1="300" x2="1050" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="small-cube" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="soft-shadow" x="-60%" y="-60%" width="220%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- A quiet, dark canvas keeps the page readable in GitHub light and dark modes. -->
+  <rect x="1" y="1" width="1198" height="598" rx="30" fill="url(#background)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="1" y="1" width="1198" height="598" rx="30" fill="url(#grid)"/>
+  <circle cx="900" cy="292" r="230" fill="url(#halo)">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1090" cy="120" r="150" fill="url(#cyan-halo)"/>
+  <path d="M-40 492C190 420 340 560 570 492S940 410 1240 500" stroke="#A5B4FC" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M-40 514C190 442 340 582 570 514S940 432 1240 522" stroke="#67E8F9" stroke-opacity="0.06" stroke-width="1.5"/>
+
+  <!-- Brand mark -->
+  <g transform="translate(72 54)" font-family="Inter, Arial, Helvetica, sans-serif">
+    <path d="M18 0 36 10 18 20 0 10Z" fill="url(#brand)"/>
+    <path d="M0 10 18 20 18 40 0 30Z" fill="#6366F1" fill-opacity="0.8"/>
+    <path d="M18 20 36 10 36 30 18 40Z" fill="#22D3EE" fill-opacity="0.65"/>
+    <path d="M18 0 36 10 18 20 0 10Z 0 10 18 20 18 40 0 30Z 18 20 36 10 36 30 18 40Z" stroke="#E0E7FF" stroke-opacity="0.55" stroke-linejoin="round"/>
+    <text x="52" y="15" fill="#F8FAFC" font-size="16" font-weight="700" letter-spacing="2">RYAN GRAPHIX</text>
+    <text x="52" y="35" fill="#8993AC" font-size="10" font-weight="600" letter-spacing="1.8">CREATIVE DEVELOPER &amp; DESIGNER</text>
+  </g>
+
+  <!-- Introduction -->
+  <g font-family="Inter, Arial, Helvetica, sans-serif">
+    <g transform="translate(72 120)">
+      <rect width="268" height="34" rx="17" fill="#8B5CF6" fill-opacity="0.12" stroke="#A5B4FC" stroke-opacity="0.28"/>
+      <circle cx="18" cy="17" r="4" fill="#67E8F9" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="22" fill="#C7D2FE" font-size="11" font-weight="700" letter-spacing="1.5">WELCOME TO MY UNIVERSE</text>
+    </g>
+    <text x="68" y="252" fill="#F8FAFC" font-size="82" font-weight="800" letter-spacing="-3">RYAN</text>
+    <text x="68" y="334" fill="url(#brand)" font-size="82" font-weight="800" letter-spacing="-3">GRAPHIX</text>
+    <text x="74" y="382" fill="#B9C2D8" font-size="21" font-weight="400">Games, design &amp; digital experiences.</text>
+    <text x="74" y="420" fill="#7F8BA8" font-size="12" font-weight="600" letter-spacing="2.4">CODE  /  DESIGN  /  PLAY</text>
+  </g>
+
+  <!-- Floating isometric cube: all motion is native SVG, with no JavaScript. -->
+  <g filter="url(#soft-shadow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0;0 10;0 0" dur="7s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-3 900 302;3 900 302;-3 900 302" dur="6s" repeatCount="indefinite"/>
+        <polygon points="900,155 1035,230 900,305 765,230" fill="url(#cube-top)" fill-opacity="0.92" stroke="#E0E7FF" stroke-opacity="0.65" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="765,230 900,305 900,450 765,375" fill="url(#cube-left)" fill-opacity="0.94" stroke="#A5B4FC" stroke-opacity="0.5" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="900,305 1035,230 1035,375 900,450" fill="url(#cube-right)" fill-opacity="0.94" stroke="#93C5FD" stroke-opacity="0.5" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M900 155 1035 230 900 305 765 230Z" fill="#FFFFFF" fill-opacity="0.08"/>
+        <path d="M792 234 900 292 1008 234M792 234 792 366 900 424 1008 366 1008 234M900 292 900 424" stroke="#E0E7FF" stroke-opacity="0.28" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M900 155 1035 230M765 230 900 305 1035 230" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+        <path d="M790 248 900 312 1010 248" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Orbital lines and moving light particles -->
+  <g transform="rotate(-18 900 302)">
+    <ellipse cx="900" cy="302" rx="238" ry="82" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="5 12">
+      <animateTransform attributeName="transform" type="rotate" values="-18 900 302;18 900 302;-18 900 302" dur="10s" repeatCount="indefinite" additive="sum"/>
+    </ellipse>
+  </g>
+  <g transform="rotate(32 900 302)">
+    <ellipse cx="900" cy="302" rx="214" ry="70" stroke="#67E8F9" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="2 14">
+      <animateTransform attributeName="transform" type="rotate" values="32 900 302;-28 900 302;32 900 302" dur="14s" repeatCount="indefinite" additive="sum"/>
+    </ellipse>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 900 302" to="360 900 302" dur="22s" repeatCount="indefinite"/>
+    <circle cx="900" cy="72" r="5" fill="#67E8F9" filter="url(#glow)"/>
+    <circle cx="900" cy="72" r="2" fill="#FFFFFF"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="360 900 302" to="0 900 302" dur="28s" repeatCount="indefinite"/>
+    <circle cx="1120" cy="302" r="4" fill="#A78BFA" filter="url(#glow)"/>
+  </g>
+
+  <!-- Small floating cubes add depth without distracting from the brand. -->
+  <g transform="translate(1090 126)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5s" repeatCount="indefinite"/>
+      <path d="M0 18 24 5 48 18 24 31Z" fill="url(#small-cube)" fill-opacity="0.9"/>
+      <path d="M0 18 24 31 24 55 0 42Z" fill="#6366F1" fill-opacity="0.75"/>
+      <path d="M24 31 48 18 48 42 24 55Z" fill="#2563EB" fill-opacity="0.8"/>
+      <path d="M0 18 24 5 48 18 24 31Z 0 18 24 31 24 55 0 42Z 24 31 48 18 48 42 24 55Z" stroke="#E0F2FE" stroke-opacity="0.55" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(682 424)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="6s" repeatCount="indefinite"/>
+      <path d="M0 12 18 3 36 12 18 21Z" fill="#67E8F9" fill-opacity="0.75"/>
+      <path d="M0 12 18 21 18 39 0 30Z" fill="#8B5CF6" fill-opacity="0.7"/>
+      <path d="M18 21 36 12 36 30 18 39Z" fill="#3B82F6" fill-opacity="0.75"/>
+      <path d="M0 12 18 3 36 12 18 21Z 0 12 18 21 18 39 0 30Z 18 21 36 12 36 30 18 39Z" stroke="#CFFAFE" stroke-opacity="0.45" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Tiny stars -->
+  <g fill="#C7D2FE">
+    <circle cx="664" cy="160" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1148" cy="254" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="724" cy="104" r="1.5"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="510" r="2"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Footer -->
+  <path d="M72 548H1128" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="2">
+    <text x="72" y="575" fill="#7F8BA8">GAMES  /  DESIGN  /  EXPERIMENTS</text>
+    <text x="1128" y="575" text-anchor="end" fill="#7F8BA8">LET'S MAKE SOMETHING GREAT</text>
+  </g>
+</svg>
