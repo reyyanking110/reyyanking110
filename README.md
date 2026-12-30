@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/reyyanking110?tab=repositories" title="Browse the source code on GitHub">
-    <img src="assets/ryan-graphix-hero.svg" width="100%" alt="Ryan Graphix — games, tools, and design, illustrated with layered browser windows">
+    <img src="assets/ryan-graphix-hero.svg" width="100%" alt="Reyyan Abbas — Reyyan Graphix Designz, using the RG business-card logo and animated pen-nib artwork">
   </a>
 </p>
 
@@ -12,8 +12,8 @@
   <a href="https://www.youtube.com/@ItsRyanGraphix"><strong>Watch ItsRyanGraphix ↗</strong></a>
 </p>
 
-# Ryan Graphix
-### Games, tools, and design for the browser
+# Reyyan Graphix Designz
+### Reyyan Abbas · Graphic Designer
 
 Here’s what’s on GitHub: a Flappy Bird-inspired game, a multilingual prompt assistant, a privacy-focused camera experiment, a portfolio and client portal, and Noor-e-Hidayat at the Shia Pearl address.
 
@@ -26,7 +26,7 @@ Here’s what’s on GitHub: a Flappy Bird-inspired game, a multilingual prompt 
 
 ## About this collection
 
-I’m Ryan Graphix, also known on GitHub as `reyyanking110`. Most of this work starts in the browser: a game to play, a tool to use, or a project to inspect.
+I’m Reyyan Abbas, a graphic designer and web creator behind Reyyan Graphix Designz. On GitHub, I’m `@reyyanking110`. Most of this work starts in the browser: a game to play, a tool to use, or a project to inspect.
 
 The work ranges from small arcade experiences to more structured apps with authentication, local data, and PWA support.
 
@@ -67,7 +67,7 @@ Count eye blinks with a webcam, adjust the sensitivity, and see a live eye-closu
 
 **[Live site](https://ryangraphix.vercel.app)** · **[Source code](https://github.com/reyyanking110/Ryan-s-Portfolio)**
 
-The portfolio and client portal behind the design work: selected projects, project detail pages, inquiry forms, authentication, dashboards, and installable PWA support.
+The portfolio and client portal for Reyyan Graphix Designz: selected projects, project detail pages, inquiry forms, authentication, dashboards, and installable PWA support.
 
 **Built with:** Next.js, React, TypeScript, Tailwind CSS, Supabase, and Serwist.
 
@@ -102,14 +102,20 @@ The exact stack varies by repository. These are the tools used across the projec
 | **Data and access** | Supabase, localStorage, IndexedDB |
 | **Browser capabilities** | MediaPipe, Web Speech API, Canvas, PWA |
 
-## Watch and follow
+## Contact and elsewhere
 
-- **[ItsRyanGraphix on YouTube](https://www.youtube.com/@ItsRyanGraphix)** — videos from the channel.
-- **[reyyanking110 on GitHub](https://github.com/reyyanking110)** — repositories, project history, and contribution activity.
-- **[Ryan Graphix portfolio](https://ryangraphix.vercel.app)** — the live portfolio and client portal.
+**Reyyan Abbas**<br>
+Graphic Designer · Reyyan Graphix Designz<br>
+Karachi, Pakistan
+
+- **Email:** [reyyanabbas658@gmail.com](mailto:reyyanabbas658@gmail.com)
+- **Phone / WhatsApp:** [+92 323 954 8457](https://wa.me/923239548457)
+- **Portfolio:** [ryangraphix.vercel.app](https://ryangraphix.vercel.app)
+- **YouTube:** [ItsRyanGraphix](https://www.youtube.com/@ItsRyanGraphix)
+- **GitHub:** [reyyanking110](https://github.com/reyyanking110)
 
 ---
 
 <p align="center">
-  <sub>Ryan Graphix · Games, tools &amp; design · GitHub @reyyanking110</sub>
+  <sub>Reyyan Graphix Designz · Reyyan Abbas · Karachi, Pakistan</sub>
 </p>
